@@ -1,0 +1,124 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family: "CrixetSans";
+  src: url("/fonts/CrixetSans/CrixetSans-Light.woff2") format("woff2");
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "CrixetSans";
+  src: url("/fonts/CrixetSans/CrixetSans-Regular.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "CrixetSans";
+  src: url("/fonts/CrixetSans/CrixetSans-Medium.woff2") format("woff2");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "CrixetSans";
+  src: url("/fonts/CrixetSans/CrixetSans-Semibold.woff2") format("woff2");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "CrixetSans";
+  src: url("/fonts/CrixetSans/CrixetSans-Bold.woff2") format("woff2");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "CrixetSans";
+  src: url("/fonts/CrixetSans/CrixetSans-RegularItalic.woff2") format("woff2");
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "CrixetSans";
+  src: url("/fonts/CrixetSans/CrixetSans-MediumItalic.woff2") format("woff2");
+  font-weight: 500;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "CrixetSans";
+  src: url("/fonts/CrixetSans/CrixetSans-BoldItalic.woff2") format("woff2");
+  font-weight: 700;
+  font-style: italic;
+  font-display: swap;
+}
+
+:root {
+  --background: #171717;
+  --foreground: #ededed;
+  --panel: #1e1e1e;
+  --card: #252525;
+  --sidebar: #1a1a1a;
+  --border: #333333;
+  --accent: #d4a574;
+  --accent-hover: #c4956a;
+  --text-primary: #ffffff;
+  --text-secondary: #9ca3af;
+  --text-muted: #6b7280;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: "CrixetSans", -apple-system, BlinkMacSystemFont, "Segoe UI",
+    Roboto, sans-serif;
+}
+
+* {
+  scrollbar-width: thin;
+  scrollbar-color: #444 transparent;
+}
+
+*::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+*::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+*::-webkit-scrollbar-thumb {
+  background: #444;
+  border-radius: 3px;
+}
+
+*::-webkit-scrollbar-thumb:hover {
+  background: #555;
+}
+
+.synctex-highlight {
+  background-color: rgba(212, 165, 116, 0.25) !important;
+  animation: synctex-flash 1.5s ease-out;
+}
+
+@keyframes synctex-flash {
+  0% { background-color: rgba(212, 165, 116, 0.45); }
+  100% { background-color: rgba(212, 165, 116, 0); }
+}
